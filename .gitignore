@@ -1,0 +1,18 @@
+# Dependencies / IDE
+.idea/
+.vscode/
+node_modules/
+vendor/
+
+# Hệ điều hành
+Thumbs.db
+.DS_Store
+
+# Log và file môi trường (không đưa mật khẩu CSDL thật lên GitHub)
+*.log
+.env
+config/*.local.php
+
+# File người dùng tải lên
+uploads/*
+!uploads/.gitkeep
