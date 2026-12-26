@@ -1,0 +1,12 @@
+<h2>Thêm người dùng</h2>
+
+<?php if (!empty($error)): ?>
+    <div class="alert alert-danger">
+        <?= e($error) ?>
+    </div>
+<?php endif; ?>
+
+<?php
+$formAction = "index.php?page=user&action=store";
+$isEdit = false;
+require __DIR__ . "/_form.php";
